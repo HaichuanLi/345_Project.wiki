@@ -5,3 +5,5 @@
 
 # System Architecture Design
 
+<img width="1820" height="536" alt="image" src="https://github.com/user-attachments/assets/ec5097df-6e30-4051-87e2-15e7f89cad34" />
+
